@@ -1,13 +1,12 @@
 import PropType from "prop-types"
 
-function Item({nome, anoLancamento, processador, armazenamento}){
+function Item({nome, peso, altura, tipagem}){
     return(
         <>
-            <li>{nome}
-                {anoLancamento}
-                {processador}
-                {armazenamento}
-            </li>
+            <li>{nome}</li>
+            <li>{peso}</li>
+            <li>{altura}</li>
+            <li>{tipagem}</li>
         </>
     )
 }
